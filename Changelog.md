@@ -1,42 +1,41 @@
-# Version History / Changelog
+# Version History
 
-## 0.0.1
+### Version 0.0.9
 
-- initial prerelease
+- fixed bugs within the generic iterators (thanks @jpaas)
+- added related tests
 
+### Version 0.0.7 / 0.0.8
 
-## 0.0.2
+- fixed bugs in ValidatorEmail (thanks @jpaas)
+- added more tests to ValidatorEmail
 
-- added ValidatorRequired
-- changed the behavior of nil value validation
+### Version 0.0.6
 
-## 0.0.3
+- unified some validators
+- added some tests for previously fixed bugs
 
-- added the ValidationIterator for mass validation
-- added travis-ci
-
-## 0.0.4
-
-- bugfixes in ValidationIterator 
-- bugfixes in other validators
-
-## 0.0.5
+### Version 0.0.5
 
 - renamed the project
 - fixed travis-ci
 - enhanced code coverage to 98%
 
-## 0.0.6
+### Version 0.0.4
 
-- unified some validators
-- added some tests for previously fixed bugs
+- bugfixes in ValidationIterator 
+- bugfixes in other validators
 
-## 0.0.7 / 0.0.8
+### Version 0.0.3
 
-- fixed bugs in ValidatorEmail (thanks @jpaas)
-- added more tests to ValidatorEmail
+- added the ValidationIterator for mass validation
+- added travis-ci
 
-## 0.0.9
+### Version 0.0.2
 
-- fixed bugs within the generic iterators (thanks @jpaas)
-- added related tests
+- added ValidatorRequired
+- changed the behavior of nil value validation
+
+### Version 0.0.1
+
+- initial prerelease
